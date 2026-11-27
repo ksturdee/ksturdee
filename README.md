@@ -50,7 +50,7 @@ Developing practical skills in marine science, programming, data analysis and re
 - Reproducible research workflows.
 
 ---
-### 02 / [Islands in Motion](https://github.com/ksturdee/CoastlinesR)
+### 03 / [Islands in Motion](https://github.com/ksturdee/CoastlinesR)
 **Coastal Change Analysis: Torres Strait, Australia**
 
 Examining historical shoreline change and low-elevation coastal exposure across three contrasting Torres Strait islands: Masig, Iama and Boigu.
