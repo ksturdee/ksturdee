@@ -61,7 +61,6 @@ Examining historical shoreline change and low-elevation coastal exposure across 
 - Investigated low-elevation coastal connectivity using LiDAR elevation data.
 - Developed GIS maps, statistical figures and an interactive ArcGIS StoryMap.
 
-Focus: Coastal geomorphology, environmental change and spatial analysis.
 ---
 
 ## ePorfolio
